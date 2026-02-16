@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# Personal-Task-Manager-Dashboard
+A Personal Task Manager Dashboard built with React and JavaScript that lets users create, view, update, and manage tasks through an interactive UI with client-side data handling only.
+>>>>>>> 6c66c3fb46208f8512ebae111870c3953ebee21c

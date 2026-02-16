@@ -1,0 +1,49 @@
+{
+    "tasks": [
+        {
+            "id": "task-001",
+            "title": "Finish project report",
+            "description": "Complete and submit the weekly project report",
+            "category": "Work",
+            "status": "completed",
+            "createdAt": "2026-02-10T09:00:00Z",
+            "updatedAt": "2026-02-10T11:00:00Z"
+        },
+        {
+            "id": "task-002",
+            "title": "Pay electricity bill",
+            "description": "Pay the monthly electricity bill online",
+            "category": "Personal",
+            "status": "completed",
+            "createdAt": "2026-02-11T08:30:00Z",
+            "updatedAt": "2026-02-11T08:45:00Z"
+        },
+        {
+            "id": "task-003",
+            "title": "Morning yoga",
+            "description": "30 minutes of stretching and breathing exercises",
+            "category": "Health",
+            "status": "completed",
+            "createdAt": "2026-02-12T06:00:00Z",
+            "updatedAt": "2026-02-12T06:30:00Z"
+        },
+        {
+            "id": "task-004",
+            "title": "Buy groceries",
+            "description": "Milk, vegetables, fruits, and bread",
+            "category": "Personal",
+            "status": "pending",
+            "createdAt": "2026-02-13T10:00:00Z",
+            "updatedAt": "2026-02-13T10:00:00Z"
+        },
+        {
+            "id": "task-005",
+            "title": "Evening walk",
+            "description": "20-minute walk after dinner",
+            "category": "Health",
+            "status": "pending",
+            "createdAt": "2026-02-14T19:30:00Z",
+            "updatedAt": "2026-02-14T19:30:00Z"
+        }
+    ]
+}
